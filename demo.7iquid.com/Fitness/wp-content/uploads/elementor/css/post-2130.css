@@ -1,0 +1,1739 @@
+.elementor-2130 .elementor-element.elementor-element-eec86ad {
+    overflow: hidden;
+}
+
+.elementor-2130 .elementor-element.elementor-element-385eced>.elementor-container>.elementor-column>.elementor-widget-wrap {
+    align-content: center;
+    align-items: center;
+}
+
+.elementor-2130 .elementor-element.elementor-element-385eced:not(.elementor-motion-effects-element-type-background),
+.elementor-2130 .elementor-element.elementor-element-385eced>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: var( --e-global-color-secondary);
+}
+
+.elementor-2130 .elementor-element.elementor-element-385eced>.elementor-background-overlay {
+    background-color: #000000;
+    opacity: 0.5;
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-2130 .elementor-element.elementor-element-385eced {
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    padding: 70px 110px 70px 100px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-8ced1fd>.elementor-element-populated {
+    border-style: solid;
+    border-width: 0px 1px 0px 0px;
+    border-color: #242424;
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    padding: 0px 40px 0px 0px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-8ced1fd>.elementor-element-populated>.elementor-background-overlay {
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-widget-image-box .elementor-image-box-title {
+    color: var( --e-global-color-primary);
+    font-weight: var( --e-global-typography-primary-font-weight);
+}
+
+.elementor-widget-image-box .elementor-image-box-description {
+    color: var( --e-global-color-text);
+    font-weight: var( --e-global-typography-text-font-weight);
+}
+
+.elementor-2130 .elementor-element.elementor-element-c2aff49 .elementor-image-box-wrapper {
+    text-align: left;
+}
+
+.elementor-2130 .elementor-element.elementor-element-c2aff49.elementor-position-right .elementor-image-box-img {
+    margin-left: 25px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-c2aff49.elementor-position-left .elementor-image-box-img {
+    margin-right: 25px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-c2aff49.elementor-position-top .elementor-image-box-img {
+    margin-bottom: 25px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-c2aff49 .elementor-image-box-title {
+    margin-bottom: 15px;
+    color: #FFFFFF;
+    font-size: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-c2aff49 .elementor-image-box-wrapper .elementor-image-box-img {
+    width: 22%;
+}
+
+.elementor-2130 .elementor-element.elementor-element-c2aff49 .elementor-image-box-img img {
+    transition-duration: 0.3s;
+}
+
+.elementor-2130 .elementor-element.elementor-element-c2aff49 .elementor-image-box-description {
+    color: #BCBCBC;
+}
+
+.elementor-2130 .elementor-element.elementor-element-57b9bef {
+    width: auto;
+    max-width: auto;
+}
+
+.elementor-2130 .elementor-element.elementor-element-57b9bef>.elementor-widget-container {
+    margin: 20px 0px 0px 0px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-57b9bef .cms-button-more .btn-more {
+    color: #FFFFFF;
+}
+
+.elementor-2130 .elementor-element.elementor-element-57b9bef .cms-button-more .btn-more:hover {
+    color: var( --e-global-color-primary);
+}
+
+.elementor-2130 .elementor-element.elementor-element-f5a6422>.elementor-element-populated {
+    border-style: solid;
+    border-width: 0px 1px 0px 0px;
+    border-color: #242424;
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    padding: 0px 40px 0px 50px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-f5a6422>.elementor-element-populated>.elementor-background-overlay {
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-2130 .elementor-element.elementor-element-3eb352d .elementor-image-box-wrapper {
+    text-align: left;
+}
+
+.elementor-2130 .elementor-element.elementor-element-3eb352d.elementor-position-right .elementor-image-box-img {
+    margin-left: 25px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-3eb352d.elementor-position-left .elementor-image-box-img {
+    margin-right: 25px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-3eb352d.elementor-position-top .elementor-image-box-img {
+    margin-bottom: 25px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-3eb352d .elementor-image-box-title {
+    margin-bottom: 15px;
+    color: #FFFFFF;
+    font-size: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-3eb352d .elementor-image-box-wrapper .elementor-image-box-img {
+    width: 22%;
+}
+
+.elementor-2130 .elementor-element.elementor-element-3eb352d .elementor-image-box-img img {
+    transition-duration: 0.3s;
+}
+
+.elementor-2130 .elementor-element.elementor-element-3eb352d .elementor-image-box-description {
+    color: #BCBCBC;
+}
+
+.elementor-2130 .elementor-element.elementor-element-a752bed {
+    width: auto;
+    max-width: auto;
+}
+
+.elementor-2130 .elementor-element.elementor-element-a752bed>.elementor-widget-container {
+    margin: 20px 0px 0px 0px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-a752bed .cms-button-more .btn-more {
+    color: #FFFFFF;
+}
+
+.elementor-2130 .elementor-element.elementor-element-a752bed .cms-button-more .btn-more:hover {
+    color: var( --e-global-color-primary);
+}
+
+.elementor-2130 .elementor-element.elementor-element-ec173bc>.elementor-element-populated {
+    border-style: solid;
+    border-width: 0px 1px 0px 0px;
+    border-color: #242424;
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    padding: 0px 40px 0px 50px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-ec173bc>.elementor-element-populated>.elementor-background-overlay {
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-2130 .elementor-element.elementor-element-d3cebe8 .elementor-image-box-wrapper {
+    text-align: left;
+}
+
+.elementor-2130 .elementor-element.elementor-element-d3cebe8.elementor-position-right .elementor-image-box-img {
+    margin-left: 25px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-d3cebe8.elementor-position-left .elementor-image-box-img {
+    margin-right: 25px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-d3cebe8.elementor-position-top .elementor-image-box-img {
+    margin-bottom: 25px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-d3cebe8 .elementor-image-box-title {
+    margin-bottom: 15px;
+    color: #FFFFFF;
+    font-size: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-d3cebe8 .elementor-image-box-wrapper .elementor-image-box-img {
+    width: 22%;
+}
+
+.elementor-2130 .elementor-element.elementor-element-d3cebe8 .elementor-image-box-img img {
+    transition-duration: 0.3s;
+}
+
+.elementor-2130 .elementor-element.elementor-element-d3cebe8 .elementor-image-box-description {
+    color: #BCBCBC;
+}
+
+.elementor-2130 .elementor-element.elementor-element-728d2e9 {
+    width: auto;
+    max-width: auto;
+}
+
+.elementor-2130 .elementor-element.elementor-element-728d2e9>.elementor-widget-container {
+    margin: 20px 0px 0px 0px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-728d2e9 .cms-button-more .btn-more {
+    color: #FFFFFF;
+}
+
+.elementor-2130 .elementor-element.elementor-element-728d2e9 .cms-button-more .btn-more:hover {
+    color: var( --e-global-color-primary);
+}
+
+.elementor-2130 .elementor-element.elementor-element-98d052c>.elementor-element-populated {
+    padding: 0px 40px 0px 50px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-2f29afb .elementor-image-box-wrapper {
+    text-align: left;
+}
+
+.elementor-2130 .elementor-element.elementor-element-2f29afb.elementor-position-right .elementor-image-box-img {
+    margin-left: 25px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-2f29afb.elementor-position-left .elementor-image-box-img {
+    margin-right: 25px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-2f29afb.elementor-position-top .elementor-image-box-img {
+    margin-bottom: 25px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-2f29afb .elementor-image-box-title {
+    margin-bottom: 15px;
+    color: #FFFFFF;
+    font-size: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-2f29afb .elementor-image-box-wrapper .elementor-image-box-img {
+    width: 22%;
+}
+
+.elementor-2130 .elementor-element.elementor-element-2f29afb .elementor-image-box-img img {
+    transition-duration: 0.3s;
+}
+
+.elementor-2130 .elementor-element.elementor-element-2f29afb .elementor-image-box-description {
+    color: #BCBCBC;
+}
+
+.elementor-2130 .elementor-element.elementor-element-1cfdc55 {
+    width: auto;
+    max-width: auto;
+}
+
+.elementor-2130 .elementor-element.elementor-element-1cfdc55>.elementor-widget-container {
+    margin: 20px 0px 0px 0px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-1cfdc55 .cms-button-more .btn-more {
+    color: #FFFFFF;
+}
+
+.elementor-2130 .elementor-element.elementor-element-1cfdc55 .cms-button-more .btn-more:hover {
+    color: var( --e-global-color-primary);
+}
+
+.elementor-2130 .elementor-element.elementor-element-21c88c2 {
+    --spacer-size: 105px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-a314514 .custom-heading {
+    font-size: 40px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.elementor-2130 .elementor-element.elementor-element-8b94b41 {
+    margin-top: 11px;
+    margin-bottom: 0px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-c048fbd>.elementor-element-populated {
+    margin: 0px 30px 0px 0px;
+    --e-column-margin-right: 30px;
+    --e-column-margin-left: 0px;
+}
+
+.elementor-widget-text-editor {
+    color: var( --e-global-color-text);
+    font-weight: var( --e-global-typography-text-font-weight);
+}
+
+.elementor-widget-text-editor.elementor-drop-cap-view-stacked .elementor-drop-cap {
+    background-color: var( --e-global-color-primary);
+}
+
+.elementor-widget-text-editor.elementor-drop-cap-view-framed .elementor-drop-cap,
+.elementor-widget-text-editor.elementor-drop-cap-view-default .elementor-drop-cap {
+    color: var( --e-global-color-primary);
+    border-color: var( --e-global-color-primary);
+}
+
+.elementor-2130 .elementor-element.elementor-element-cd688a7>.elementor-widget-container {
+    margin: 40px 0px 0px 0px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-c2e2a53 .cms-fancy-box-carousel .item-icon {
+    font-size: 6px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-c2e2a53 .cms-slick-carousel .slick-list .slick-slide {
+    padding: 10px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-c2e2a53 .cms-slick-carousel .slick-list {
+    margin: 0 -10px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-0ff548b {
+    margin-top: 40px;
+    margin-bottom: 0px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-eaf8244>.elementor-element-populated {
+    margin: 0px 30px 0px 0px;
+    --e-column-margin-right: 30px;
+    --e-column-margin-left: 0px;
+}
+
+.elementor-widget-image .widget-image-caption {
+    color: var( --e-global-color-text);
+    font-weight: var( --e-global-typography-text-font-weight);
+}
+
+.elementor-2130 .elementor-element.elementor-element-fa2d620:not(.elementor-motion-effects-element-type-background)>.elementor-widget-wrap,
+.elementor-2130 .elementor-element.elementor-element-fa2d620>.elementor-widget-wrap>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-image: url("https://demo.7iquid.com/peaker/wp-content/uploads/2022/02/about2.jpg");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.elementor-bc-flex-widget .elementor-2130 .elementor-element.elementor-element-fa2d620.elementor-column .elementor-widget-wrap {
+    align-items: center;
+}
+
+.elementor-2130 .elementor-element.elementor-element-fa2d620.elementor-column.elementor-element[data-element_type="column"]>.elementor-widget-wrap.elementor-element-populated {
+    align-content: center;
+    align-items: center;
+}
+
+.elementor-2130 .elementor-element.elementor-element-fa2d620>.elementor-element-populated {
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+}
+
+.elementor-2130 .elementor-element.elementor-element-fa2d620>.elementor-element-populated>.elementor-background-overlay {
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-2130 .elementor-element.elementor-element-86b070d {
+    --spacer-size: 150px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-bb2ed38 .cms-video-popup .content-inner {
+    justify-content: center;
+}
+
+.elementor-2130 .elementor-element.elementor-element-bb2ed38 .cms-video-popup .video-play-button {
+    width: 62px;
+    height: 62px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-bb2ed38 .cms-video-popup .video-play-button i {
+    font-size: 27px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-b6a4751 {
+    --spacer-size: 150px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-99b6df0:not(.elementor-motion-effects-element-type-background),
+.elementor-2130 .elementor-element.elementor-element-99b6df0>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: var( --e-global-color-secondary);
+}
+
+.elementor-2130 .elementor-element.elementor-element-99b6df0>.elementor-background-overlay {
+    background-image: url("https://demo.7iquid.com/peaker/wp-content/uploads/2022/03/h2_class_overlay.png");
+    background-position: top right;
+    background-repeat: no-repeat;
+    opacity: 1;
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-2130 .elementor-element.elementor-element-99b6df0 {
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    margin-top: 110px;
+    margin-bottom: 0px;
+    padding: 110px 0px 55px 0px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-482de43 .custom-heading {
+    color: #FFFFFF;
+    font-size: 40px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.elementor-2130 .elementor-element.elementor-element-f626211>.elementor-widget-container {
+    margin: 10px 0px 0px 0px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-f626211 {
+    color: #BCBCBC;
+}
+
+.elementor-2130 .elementor-element.elementor-element-ce228a3.elementor-column>.elementor-widget-wrap {
+    justify-content: flex-end;
+}
+
+.elementor-2130 .elementor-element.elementor-element-01cf7a0 {
+    width: auto;
+    max-width: auto;
+}
+
+.elementor-2130 .elementor-element.elementor-element-01cf7a0>.elementor-widget-container {
+    margin: 30px 0px 0px 0px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-36d3f19:not(.elementor-motion-effects-element-type-background),
+.elementor-2130 .elementor-element.elementor-element-36d3f19>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: #E5E5E5;
+}
+
+.elementor-2130 .elementor-element.elementor-element-36d3f19 {
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+}
+
+.elementor-2130 .elementor-element.elementor-element-36d3f19>.elementor-background-overlay {
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-2130 .elementor-element.elementor-element-0779504 .cms-slick-carousel .slick-list .slick-slide {
+    padding: 0 0px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-0779504 .cms-slick-carousel .slick-list {
+    margin: 0 -0px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-c1e3c25 {
+    --spacer-size: 174px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-12a1d22 {
+    margin-top: -115px;
+    margin-bottom: 0px;
+    padding: 0px 150px 10px 150px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-a335f44>.elementor-widget-container {
+    background-color: var( --e-global-color-secondary);
+}
+
+.elementor-2130 .elementor-element.elementor-element-a335f44 .cms-fancy-box .elementor-icon {
+    color: var( --e-global-color-secondary);
+    font-size: 68px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-a335f44 .cms-fancy-box .elementor-icon svg {
+    fill: var( --e-global-color-secondary);
+    width: 68px;
+    max-height: unset;
+}
+
+.elementor-2130 .elementor-element.elementor-element-a335f44 .cms-fancy-box .elementor-icon i {
+    transform: rotate(0deg);
+}
+
+.elementor-2130 .elementor-element.elementor-element-a335f44 .cms-fancy-box-title {
+    color: #FFFFFF;
+    text-transform: uppercase;
+}
+
+.elementor-2130 .elementor-element.elementor-element-a335f44 .cms-fancy-box-title a {
+    color: #FFFFFF;
+}
+
+.elementor-2130 .elementor-element.elementor-element-a335f44 .cms-fancy-box-description {
+    color: #BCBCBC;
+}
+
+.elementor-2130 .elementor-element.elementor-element-e72befe>.elementor-widget-container {
+    background-color: var( --e-global-color-secondary);
+}
+
+.elementor-2130 .elementor-element.elementor-element-e72befe .cms-fancy-box .elementor-icon {
+    color: var( --e-global-color-secondary);
+}
+
+.elementor-2130 .elementor-element.elementor-element-e72befe .cms-fancy-box .elementor-icon svg {
+    fill: var( --e-global-color-secondary);
+}
+
+.elementor-2130 .elementor-element.elementor-element-e72befe .cms-fancy-box .elementor-icon i {
+    transform: rotate(0deg);
+}
+
+.elementor-2130 .elementor-element.elementor-element-e72befe .cms-fancy-box-title {
+    color: #FFFFFF;
+    text-transform: uppercase;
+}
+
+.elementor-2130 .elementor-element.elementor-element-e72befe .cms-fancy-box-title a {
+    color: #FFFFFF;
+}
+
+.elementor-2130 .elementor-element.elementor-element-e72befe .cms-fancy-box-description {
+    color: #BCBCBC;
+}
+
+.elementor-2130 .elementor-element.elementor-element-0a67c04>.elementor-widget-container {
+    background-color: var( --e-global-color-secondary);
+}
+
+.elementor-2130 .elementor-element.elementor-element-0a67c04 .cms-fancy-box .elementor-icon {
+    color: var( --e-global-color-secondary);
+}
+
+.elementor-2130 .elementor-element.elementor-element-0a67c04 .cms-fancy-box .elementor-icon svg {
+    fill: var( --e-global-color-secondary);
+}
+
+.elementor-2130 .elementor-element.elementor-element-0a67c04 .cms-fancy-box .elementor-icon i {
+    transform: rotate(0deg);
+}
+
+.elementor-2130 .elementor-element.elementor-element-0a67c04 .cms-fancy-box-title {
+    color: #FFFFFF;
+    text-transform: uppercase;
+}
+
+.elementor-2130 .elementor-element.elementor-element-0a67c04 .cms-fancy-box-title a {
+    color: #FFFFFF;
+}
+
+.elementor-2130 .elementor-element.elementor-element-0a67c04 .cms-fancy-box-description {
+    color: #BCBCBC;
+}
+
+.elementor-2130 .elementor-element.elementor-element-4402924 {
+    margin-top: 86px;
+    margin-bottom: 0px;
+    padding: 0px 150px 10px 150px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-7989942>.elementor-element-populated {
+    margin: 0px 90px 0px 0px;
+    --e-column-margin-right: 90px;
+    --e-column-margin-left: 0px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-b83cb1e .custom-heading {
+    font-size: 40px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.elementor-2130 .elementor-element.elementor-element-b83cb1e .cms-heading .custom-description {
+    font-size: 15px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-951a4c4>.elementor-widget-container {
+    margin: 35px 0px 0px 0px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-78677e7 .custom-heading {
+    font-size: 40px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.elementor-2130 .elementor-element.elementor-element-78677e7 .cms-heading .custom-description {
+    font-size: 15px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-2e1ecb8>.elementor-widget-container {
+    margin: 40px 0px 0px 0px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-4abedb7:not(.elementor-motion-effects-element-type-background),
+.elementor-2130 .elementor-element.elementor-element-4abedb7>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-image: url("https://demo.7iquid.com/peaker/wp-content/uploads/2022/02/about_3.jpg");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.elementor-2130 .elementor-element.elementor-element-4abedb7>.elementor-background-overlay {
+    background-color: var( --e-global-color-secondary);
+    opacity: 0.75;
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-2130 .elementor-element.elementor-element-4abedb7 {
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    margin-top: 80px;
+    margin-bottom: 0px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-0c16e85 {
+    --spacer-size: 105px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-6ea45e1 .cms-heading {
+    text-align: center;
+}
+
+.elementor-2130 .elementor-element.elementor-element-6ea45e1 .custom-heading {
+    color: #FFFFFF;
+    text-transform: uppercase;
+}
+
+.elementor-2130 .elementor-element.elementor-element-6ea45e1 .custom-description {
+    color: #BCBCBC;
+}
+
+.elementor-2130 .elementor-element.elementor-element-6ea45e1 .cms-heading .custom-description {
+    font-size: 15px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-4b31e85 {
+    margin-top: 47px;
+    margin-bottom: 0px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-014e69f.elementor-position-right .elementor-image-box-img {
+    margin-left: 23px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-014e69f.elementor-position-left .elementor-image-box-img {
+    margin-right: 23px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-014e69f.elementor-position-top .elementor-image-box-img {
+    margin-bottom: 23px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-014e69f .elementor-image-box-title {
+    margin-bottom: 18px;
+    color: #FFFFFF;
+    font-size: 17px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.elementor-2130 .elementor-element.elementor-element-014e69f .elementor-image-box-wrapper .elementor-image-box-img {
+    width: 30%;
+}
+
+.elementor-2130 .elementor-element.elementor-element-014e69f .elementor-image-box-img img {
+    transition-duration: 0.3s;
+}
+
+.elementor-2130 .elementor-element.elementor-element-014e69f .elementor-image-box-description {
+    color: #BCBCBC;
+}
+
+.elementor-2130 .elementor-element.elementor-element-3d6affb.elementor-position-right .elementor-image-box-img {
+    margin-left: 23px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-3d6affb.elementor-position-left .elementor-image-box-img {
+    margin-right: 23px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-3d6affb.elementor-position-top .elementor-image-box-img {
+    margin-bottom: 23px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-3d6affb .elementor-image-box-title {
+    margin-bottom: 18px;
+    color: #FFFFFF;
+    font-size: 17px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.elementor-2130 .elementor-element.elementor-element-3d6affb .elementor-image-box-wrapper .elementor-image-box-img {
+    width: 30%;
+}
+
+.elementor-2130 .elementor-element.elementor-element-3d6affb .elementor-image-box-img img {
+    transition-duration: 0.3s;
+}
+
+.elementor-2130 .elementor-element.elementor-element-3d6affb .elementor-image-box-description {
+    color: #BCBCBC;
+}
+
+.elementor-2130 .elementor-element.elementor-element-88b2e48.elementor-position-right .elementor-image-box-img {
+    margin-left: 23px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-88b2e48.elementor-position-left .elementor-image-box-img {
+    margin-right: 23px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-88b2e48.elementor-position-top .elementor-image-box-img {
+    margin-bottom: 23px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-88b2e48 .elementor-image-box-title {
+    margin-bottom: 18px;
+    color: #FFFFFF;
+    font-size: 17px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.elementor-2130 .elementor-element.elementor-element-88b2e48 .elementor-image-box-wrapper .elementor-image-box-img {
+    width: 30%;
+}
+
+.elementor-2130 .elementor-element.elementor-element-88b2e48 .elementor-image-box-img img {
+    transition-duration: 0.3s;
+}
+
+.elementor-2130 .elementor-element.elementor-element-88b2e48 .elementor-image-box-description {
+    color: #BCBCBC;
+}
+
+.elementor-2130 .elementor-element.elementor-element-b885d6e.elementor-position-right .elementor-image-box-img {
+    margin-left: 23px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-b885d6e.elementor-position-left .elementor-image-box-img {
+    margin-right: 23px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-b885d6e.elementor-position-top .elementor-image-box-img {
+    margin-bottom: 23px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-b885d6e .elementor-image-box-title {
+    margin-bottom: 18px;
+    color: #FFFFFF;
+    font-size: 17px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.elementor-2130 .elementor-element.elementor-element-b885d6e .elementor-image-box-wrapper .elementor-image-box-img {
+    width: 30%;
+}
+
+.elementor-2130 .elementor-element.elementor-element-b885d6e .elementor-image-box-img img {
+    transition-duration: 0.3s;
+}
+
+.elementor-2130 .elementor-element.elementor-element-b885d6e .elementor-image-box-description {
+    color: #BCBCBC;
+}
+
+.elementor-2130 .elementor-element.elementor-element-d0f1885 {
+    --spacer-size: 87px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-b346c0f:not(.elementor-motion-effects-element-type-background),
+.elementor-2130 .elementor-element.elementor-element-b346c0f>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: #F2F2F2;
+}
+
+.elementor-2130 .elementor-element.elementor-element-b346c0f>.elementor-background-overlay {
+    background-image: url("https://demo.7iquid.com/peaker/wp-content/uploads/2022/02/testi_bg_2.png");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    opacity: 0.6;
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-2130 .elementor-element.elementor-element-b346c0f {
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-a9256de:not(.elementor-motion-effects-element-type-background),
+.elementor-2130 .elementor-element.elementor-element-a9256de>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: #FFFFFF;
+}
+
+.elementor-2130 .elementor-element.elementor-element-a9256de {
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    margin-top: -50px;
+    margin-bottom: 0px;
+    padding: 23px 0px 20px 0px;
+    z-index: 1;
+}
+
+.elementor-2130 .elementor-element.elementor-element-a9256de>.elementor-background-overlay {
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-2130 .elementor-element.elementor-element-f71177b .cms-counter {
+    text-align: center;
+}
+
+.elementor-2130 .elementor-element.elementor-element-f71177b .cms-counter-number-wrapper {
+    font-style: italic;
+}
+
+.elementor-2130 .elementor-element.elementor-element-f71177b .cms-counter-title {
+    color: #777777;
+    font-size: 15px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-top: 4px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-f71177b .cms-counter-number-suffix {
+    color: var( --e-global-color-secondary);
+}
+
+.elementor-2130 .elementor-element.elementor-element-8215bb0 .cms-counter {
+    text-align: center;
+}
+
+.elementor-2130 .elementor-element.elementor-element-8215bb0 .cms-counter-number-wrapper {
+    font-style: italic;
+}
+
+.elementor-2130 .elementor-element.elementor-element-8215bb0 .cms-counter-title {
+    color: #777777;
+    font-size: 15px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-top: 4px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-8215bb0 .cms-counter-number-suffix {
+    color: var( --e-global-color-secondary);
+}
+
+.elementor-2130 .elementor-element.elementor-element-23a4eb2 .cms-counter {
+    text-align: center;
+}
+
+.elementor-2130 .elementor-element.elementor-element-23a4eb2 .cms-counter-number-wrapper {
+    font-style: italic;
+}
+
+.elementor-2130 .elementor-element.elementor-element-23a4eb2 .cms-counter-title {
+    color: #777777;
+    font-size: 15px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-top: 4px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-23a4eb2 .cms-counter-number-suffix {
+    color: var( --e-global-color-secondary);
+}
+
+.elementor-2130 .elementor-element.elementor-element-e972a54 .cms-counter {
+    text-align: center;
+}
+
+.elementor-2130 .elementor-element.elementor-element-e972a54 .cms-counter-number-wrapper {
+    font-style: italic;
+}
+
+.elementor-2130 .elementor-element.elementor-element-e972a54 .cms-counter-title {
+    color: #777777;
+    font-size: 15px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-top: 4px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-e972a54 .cms-counter-number-suffix {
+    color: var( --e-global-color-secondary);
+}
+
+.elementor-2130 .elementor-element.elementor-element-937e8c2 {
+    padding: 0px 35px 0px 35px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-3180f2e {
+    --spacer-size: 24px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-3180f2e>.elementor-widget-container {
+    margin: -12px 0px 0px 0px;
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: #D5D5D5;
+}
+
+.elementor-2130 .elementor-element.elementor-element-4ab3c95 {
+    margin-top: 70px;
+    margin-bottom: 0px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-2b72253 .cms-testimonial-carousel .client-said {
+    color: var( --e-global-color-secondary);
+}
+
+.elementor-2130 .elementor-element.elementor-element-2b72253 .cms-testimonial-carousel .client-image img {
+    width: 120px;
+    height: auto;
+    border-radius: 0px 0px 0px 0px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-2b72253 .cms-testimonial-carousel .client-image .image-wrap {
+    border-radius: 0px 0px 0px 0px;
+    border-color: var( --e-global-color-5147f52);
+}
+
+.elementor-2130 .elementor-element.elementor-element-2b72253 .cms-testimonial-carousel .client-name .name-text {
+    color: var( --e-global-color-secondary);
+}
+
+.elementor-2130 .elementor-element.elementor-element-2b72253 .cms-testimonial-carousel-syncing .client-name .name-text {
+    color: var( --e-global-color-secondary);
+}
+
+.elementor-2130 .elementor-element.elementor-element-2b72253 .cms-testimonial-carousel .client-job,
+.elementor-2130 .elementor-element.elementor-element-2b72253 .cms-testimonial-carousel-syncing .client-job {
+    text-transform: uppercase;
+}
+
+.elementor-2130 .elementor-element.elementor-element-2b72253 .cms-slick-carousel .slick-list .slick-slide {
+    padding: 0 10px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-2b72253 .cms-slick-carousel .slick-list {
+    margin: 0 -10px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-2b72253 .cms-slick-slider .slick-dots li button:before {
+    background-color: var( --e-global-color-secondary);
+}
+
+.elementor-2130 .elementor-element.elementor-element-2b72253 .cms-slick-slider .slick-dots li.slick-active button {
+    border-color: var( --e-global-color-secondary);
+}
+
+.elementor-2130 .elementor-element.elementor-element-2d0df9f {
+    --spacer-size: 115px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-8528782 {
+    --spacer-size: 105px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-0a930b6 .cms-heading {
+    text-align: center;
+}
+
+.elementor-2130 .elementor-element.elementor-element-0a930b6 .custom-heading {
+    text-transform: uppercase;
+}
+
+.elementor-2130 .elementor-element.elementor-element-0a930b6 .cms-heading .custom-description {
+    font-size: 15px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-7e80b1e>.elementor-widget-container {
+    margin: 45px 0px 0px 0px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-7e80b1e .cms-slick-carousel .slick-list .slick-slide {
+    padding: 15px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-7e80b1e .cms-slick-carousel .slick-list {
+    margin: 0 -15px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-f43bf5b:not(.elementor-motion-effects-element-type-background),
+.elementor-2130 .elementor-element.elementor-element-f43bf5b>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-image: url("https://demo.7iquid.com/peaker/wp-content/uploads/2022/03/h2_callBG.jpg");
+    background-position: center right;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.elementor-2130 .elementor-element.elementor-element-f43bf5b {
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    margin-top: 110px;
+    margin-bottom: 0px;
+    padding: 0px 60px 0px 60px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-f43bf5b>.elementor-background-overlay {
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-bc-flex-widget .elementor-2130 .elementor-element.elementor-element-c0ee174.elementor-column .elementor-widget-wrap {
+    align-items: flex-end;
+}
+
+.elementor-2130 .elementor-element.elementor-element-c0ee174.elementor-column.elementor-element[data-element_type="column"]>.elementor-widget-wrap.elementor-element-populated {
+    align-content: flex-end;
+    align-items: flex-end;
+}
+
+.elementor-2130 .elementor-element.elementor-element-c0ee174.elementor-column>.elementor-widget-wrap {
+    justify-content: flex-end;
+}
+
+.elementor-2130 .elementor-element.elementor-element-c0ee174>.elementor-element-populated {
+    margin: -80px 0px 0px 0px;
+    --e-column-margin-right: 0px;
+    --e-column-margin-left: 0px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-0c8c22d {
+    z-index: 2;
+}
+
+.elementor-2130 .elementor-element.elementor-element-1a6eea9 {
+    --spacer-size: 95px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-e65b066>.elementor-element-populated {
+    margin: 0px 0px 0px -54px;
+    --e-column-margin-right: 0px;
+    --e-column-margin-left: -54px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-f2d9af7 {
+    z-index: 1;
+    color: #FFFFFF;
+    font-size: 150px;
+    font-weight: 900;
+    text-transform: uppercase;
+    font-style: italic;
+    line-height: 1em;
+    letter-spacing: 0px;
+}
+
+body:not(.rtl) .elementor-2130 .elementor-element.elementor-element-ac55a7a {
+    left: 25px;
+}
+
+body.rtl .elementor-2130 .elementor-element.elementor-element-ac55a7a {
+    right: 25px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-ac55a7a {
+    bottom: 0px;
+    color: var( --e-global-color-5147f52);
+    font-size: 150px;
+    font-weight: 900;
+    text-transform: uppercase;
+    font-style: italic;
+    line-height: 1em;
+    letter-spacing: 0px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-63d075e {
+    margin-top: -10px;
+    margin-bottom: 0px;
+    z-index: 1;
+}
+
+.elementor-2130 .elementor-element.elementor-element-d72f678 .custom-heading {
+    color: #FFFFFF;
+    font-weight: 900;
+    text-transform: uppercase;
+    font-style: italic;
+    letter-spacing: 2.5px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-39e9aca>.elementor-widget-container {
+    margin: 12px 0px 0px 0px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-39e9aca {
+    color: #F2F2F2;
+    font-size: 17px;
+    font-weight: 400;
+}
+
+.elementor-2130 .elementor-element.elementor-element-f5b156c>.elementor-widget-container {
+    margin: 40px 0px 0px 0px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-480850d {
+    --spacer-size: 100px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-2ff3698>.elementor-background-overlay {
+    background-image: url("https://demo.7iquid.com/peaker/wp-content/uploads/2022/02/bmi_overlay.png");
+    background-position: center right;
+    background-repeat: no-repeat;
+    opacity: 0.5;
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-2130 .elementor-element.elementor-element-2ff3698 {
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    padding: 78px 0px 110px 0px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-58b411c {
+    margin-top: 0px;
+    margin-bottom: 30px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-8fc7839>.elementor-widget-container {
+    margin: 17px 0px 0px 0px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-8fc7839 .custom-heading {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-581db39>.elementor-widget-container {
+    margin: 6px 0px 0px 0px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-49f7a24:not(.elementor-motion-effects-element-type-background),
+.elementor-2130 .elementor-element.elementor-element-49f7a24>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: var( --e-global-color-secondary);
+}
+
+.elementor-2130 .elementor-element.elementor-element-49f7a24>.elementor-background-overlay {
+    background-image: url("https://demo.7iquid.com/peaker/wp-content/uploads/2022/03/bee_bg.jpg");
+    background-position: bottom center;
+    background-repeat: no-repeat;
+    opacity: 1;
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-2130 .elementor-element.elementor-element-49f7a24 {
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    padding: 107px 0px 65px 0px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-c81a2d3 .cms-heading {
+    text-align: center;
+}
+
+.elementor-2130 .elementor-element.elementor-element-c81a2d3 .custom-heading {
+    color: #FFFFFF;
+    text-transform: uppercase;
+}
+
+.elementor-2130 .elementor-element.elementor-element-c81a2d3 .custom-description {
+    color: #BCBCBC;
+}
+
+.elementor-2130 .elementor-element.elementor-element-c81a2d3 .cms-heading .custom-description {
+    font-size: 15px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-81b8cb4>.elementor-widget-container {
+    margin: 62px 0px 0px 0px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-81b8cb4 .cms-slick-carousel .slick-list .slick-slide {
+    padding: 0 15px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-81b8cb4 .cms-slick-carousel .slick-list {
+    margin: 0 -15px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-384c432 {
+    --spacer-size: 105px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-eaeafeb .cms-heading {
+    text-align: center;
+}
+
+.elementor-2130 .elementor-element.elementor-element-eaeafeb .custom-heading {
+    text-transform: uppercase;
+}
+
+.elementor-2130 .elementor-element.elementor-element-eaeafeb .cms-heading .custom-description {
+    font-size: 15px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-397efcd {
+    margin-top: 46px;
+    margin-bottom: 0px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-f438481 .cms-pricing-wrap .pricing-price-currency {
+    color: #FFFFFF !important;
+    font-size: 20px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-f438481 .cms-pricing-wrap .pricing-price-value {
+    color: #FFFFFF;
+}
+
+.elementor-2130 .elementor-element.elementor-element-f438481 .cms-pricing-wrap .pricing-price-separator {
+    color: #FFFFFF;
+}
+
+.elementor-2130 .elementor-element.elementor-element-f438481 .cms-pricing-wrap .pricing-price-duration {
+    color: #FFFFFF;
+}
+
+.elementor-2130 .elementor-element.elementor-element-588b84f .cms-pricing-wrap .pricing-price-currency {
+    color: #FFFFFF !important;
+    font-size: 20px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-588b84f .cms-pricing-wrap .pricing-price-value {
+    color: #FFFFFF;
+}
+
+.elementor-2130 .elementor-element.elementor-element-588b84f .cms-pricing-wrap .pricing-price-separator {
+    color: #FFFFFF;
+}
+
+.elementor-2130 .elementor-element.elementor-element-588b84f .cms-pricing-wrap .pricing-price-duration {
+    color: #FFFFFF;
+}
+
+.elementor-2130 .elementor-element.elementor-element-1a58055 .cms-pricing-wrap .pricing-price-currency {
+    color: #FFFFFF !important;
+    font-size: 20px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-1a58055 .cms-pricing-wrap .pricing-price-value {
+    color: #FFFFFF;
+}
+
+.elementor-2130 .elementor-element.elementor-element-1a58055 .cms-pricing-wrap .pricing-price-separator {
+    color: #FFFFFF;
+}
+
+.elementor-2130 .elementor-element.elementor-element-1a58055 .cms-pricing-wrap .pricing-price-duration {
+    color: #FFFFFF;
+}
+
+.elementor-2130 .elementor-element.elementor-element-c4380ba {
+    margin-top: 28px;
+    margin-bottom: 0px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-b79a0fc:not(.elementor-motion-effects-element-type-background),
+.elementor-2130 .elementor-element.elementor-element-b79a0fc>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-image: url("https://demo.7iquid.com/peaker/wp-content/uploads/2022/02/event_left.jpg");
+    background-position: center left;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.elementor-2130 .elementor-element.elementor-element-b79a0fc {
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    padding: 45px 38px 28px 38px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-b79a0fc>.elementor-background-overlay {
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-2130 .elementor-element.elementor-element-32fbd01 {
+    --spacer-size: 200px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-68d129a .cms-button-more .btn-more {
+    color: #FFFFFF;
+}
+
+.elementor-2130 .elementor-element.elementor-element-68d129a .cms-button-more .btn-more:after {
+    border-color: #FFC702;
+}
+
+.elementor-2130 .elementor-element.elementor-element-42849be:not(.elementor-motion-effects-element-type-background),
+.elementor-2130 .elementor-element.elementor-element-42849be>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-image: url("https://demo.7iquid.com/peaker/wp-content/uploads/2022/02/event_right.jpg");
+    background-position: center left;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.elementor-2130 .elementor-element.elementor-element-42849be {
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    padding: 45px 38px 28px 38px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-42849be>.elementor-background-overlay {
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-2130 .elementor-element.elementor-element-a40b259 {
+    --spacer-size: 200px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-8bc1820 .cms-button-more .btn-more {
+    color: #FFFFFF;
+}
+
+.elementor-2130 .elementor-element.elementor-element-8bc1820 .cms-button-more .btn-more:after {
+    border-color: #FFC702;
+}
+
+.elementor-2130 .elementor-element.elementor-element-ef59934 {
+    margin-top: 25px;
+    margin-bottom: 0px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-986f24b .cms-button {
+    text-align: center;
+}
+
+.elementor-2130 .elementor-element.elementor-element-46318b6 {
+    margin-top: 115px;
+    margin-bottom: 0px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-31a70c0 .cms-slick-carousel .slick-list .slick-slide {
+    padding: 0 0px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-31a70c0 .cms-slick-carousel .slick-list {
+    margin: 0 -0px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-14998a8:not(.elementor-motion-effects-element-type-background),
+.elementor-2130 .elementor-element.elementor-element-14998a8>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: #EEEEEE;
+}
+
+.elementor-2130 .elementor-element.elementor-element-14998a8 {
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    padding: 0px 110px 0px 110px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-14998a8>.elementor-background-overlay {
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-2130 .elementor-element.elementor-element-c01c401 .cms-slick-carousel .slick-list .slick-slide {
+    padding: 0 15px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-c01c401 .cms-slick-carousel .slick-list {
+    margin: 0 -15px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-7d1b832 {
+    --spacer-size: 105px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-5caa8bb .cms-heading {
+    text-align: center;
+}
+
+.elementor-2130 .elementor-element.elementor-element-5caa8bb .custom-heading {
+    text-transform: uppercase;
+}
+
+.elementor-2130 .elementor-element.elementor-element-5caa8bb .cms-heading .custom-description {
+    font-size: 15px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-909ea16>.elementor-widget-container {
+    margin: 60px 0px 0px 0px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-909ea16 .cms-slick-carousel .slick-list .slick-slide {
+    padding: 0 15px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-909ea16 .cms-slick-carousel .slick-list {
+    margin: 0 -15px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-b504116 {
+    margin-top: 90px;
+    margin-bottom: -1px;
+}
+
+.elementor-2130 .elementor-element.elementor-element-2f4c8bf iframe {
+    height: 600px;
+    filter: brightness( 100%) contrast( 100%) saturate( 0%) blur( 0px) hue-rotate( 0deg);
+}
+
+.elementor-2130 .elementor-element.elementor-element-2f4c8bf:hover iframe {
+    filter: brightness( 100%) contrast( 100%) saturate( 90%) blur( 0px) hue-rotate( 0deg);
+}
+
+.elementor-2130 .elementor-element.elementor-element-840a0a3>.elementor-widget-container {
+    margin: -460px 0px 0px 0px;
+}
+
+@media(min-width:768px) {
+    .elementor-2130 .elementor-element.elementor-element-c048fbd {
+        width: 59%;
+    }
+    .elementor-2130 .elementor-element.elementor-element-96c344d {
+        width: 41%;
+    }
+    .elementor-2130 .elementor-element.elementor-element-eaf8244 {
+        width: 60%;
+    }
+    .elementor-2130 .elementor-element.elementor-element-fa2d620 {
+        width: 40%;
+    }
+    .elementor-2130 .elementor-element.elementor-element-48ea7e0 {
+        width: 60%;
+    }
+    .elementor-2130 .elementor-element.elementor-element-ce228a3 {
+        width: 40%;
+    }
+    .elementor-2130 .elementor-element.elementor-element-c0ee174 {
+        width: 33%;
+    }
+    .elementor-2130 .elementor-element.elementor-element-c8a3e14 {
+        width: 67%;
+    }
+    .elementor-2130 .elementor-element.elementor-element-1ac5a3a {
+        width: 60%;
+    }
+    .elementor-2130 .elementor-element.elementor-element-beb5dad {
+        width: 40%;
+    }
+    .elementor-2130 .elementor-element.elementor-element-b51f013 {
+        width: 34%;
+    }
+    .elementor-2130 .elementor-element.elementor-element-3565fc0 {
+        width: 66%;
+    }
+}
+
+@media(max-width:1024px) and (min-width:768px) {
+    .elementor-2130 .elementor-element.elementor-element-8ced1fd {
+        width: 50%;
+    }
+    .elementor-2130 .elementor-element.elementor-element-f5a6422 {
+        width: 50%;
+    }
+    .elementor-2130 .elementor-element.elementor-element-ec173bc {
+        width: 50%;
+    }
+    .elementor-2130 .elementor-element.elementor-element-98d052c {
+        width: 50%;
+    }
+    .elementor-2130 .elementor-element.elementor-element-c048fbd {
+        width: 100%;
+    }
+    .elementor-2130 .elementor-element.elementor-element-96c344d {
+        width: 100%;
+    }
+    .elementor-2130 .elementor-element.elementor-element-7989942 {
+        width: 100%;
+    }
+    .elementor-2130 .elementor-element.elementor-element-8cd37c9 {
+        width: 100%;
+    }
+    .elementor-2130 .elementor-element.elementor-element-b06a4d2 {
+        width: 50%;
+    }
+    .elementor-2130 .elementor-element.elementor-element-e034faa {
+        width: 50%;
+    }
+    .elementor-2130 .elementor-element.elementor-element-f446c05 {
+        width: 50%;
+    }
+    .elementor-2130 .elementor-element.elementor-element-40cc307 {
+        width: 50%;
+    }
+    .elementor-2130 .elementor-element.elementor-element-854cff8 {
+        width: 50%;
+    }
+    .elementor-2130 .elementor-element.elementor-element-f6debf0 {
+        width: 50%;
+    }
+    .elementor-2130 .elementor-element.elementor-element-37d4e68 {
+        width: 50%;
+    }
+    .elementor-2130 .elementor-element.elementor-element-6eb088f {
+        width: 50%;
+    }
+    .elementor-2130 .elementor-element.elementor-element-c0ee174 {
+        width: 100%;
+    }
+    .elementor-2130 .elementor-element.elementor-element-c8a3e14 {
+        width: 100%;
+    }
+    .elementor-2130 .elementor-element.elementor-element-c016fd7 {
+        width: 100%;
+    }
+    .elementor-2130 .elementor-element.elementor-element-d3e031c {
+        width: 100%;
+    }
+    .elementor-2130 .elementor-element.elementor-element-eb67d4c {
+        width: 100%;
+    }
+    .elementor-2130 .elementor-element.elementor-element-b51f013 {
+        width: 50%;
+    }
+}
+
+@media(max-width:1024px) {
+    .elementor-2130 .elementor-element.elementor-element-385eced {
+        padding: 60px 15px 60px 15px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-f5a6422>.elementor-element-populated {
+        border-width: 0px 0px 0px 0px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-ec173bc>.elementor-element-populated {
+        margin: 60px 0px 0px 0px;
+        --e-column-margin-right: 0px;
+        --e-column-margin-left: 0px;
+        padding: 0px 40px 0px 0px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-98d052c>.elementor-element-populated {
+        margin: 60px 0px 0px 0px;
+        --e-column-margin-right: 0px;
+        --e-column-margin-left: 0px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-c048fbd>.elementor-element-populated {
+        margin: 0px 0px 0px 0px;
+        --e-column-margin-right: 0px;
+        --e-column-margin-left: 0px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-96c344d>.elementor-element-populated {
+        margin: 50px 0px 0px 0px;
+        --e-column-margin-right: 0px;
+        --e-column-margin-left: 0px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-86b070d {
+        --spacer-size: 80px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-b6a4751 {
+        --spacer-size: 80px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-99b6df0 {
+        padding: 110px 5px 55px 5px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-12a1d22 {
+        padding: 0px 15px 0px 15px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-4402924 {
+        padding: 0px 15px 0px 15px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-7989942>.elementor-element-populated {
+        margin: 0px 0px 0px 0px;
+        --e-column-margin-right: 0px;
+        --e-column-margin-left: 0px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-8cd37c9>.elementor-element-populated {
+        margin: 40px 0px 0px 0px;
+        --e-column-margin-right: 0px;
+        --e-column-margin-left: 0px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-88b2e48>.elementor-widget-container {
+        margin: 15px 0px 0px 0px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-b885d6e>.elementor-widget-container {
+        margin: 15px 0px 0px 0px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-23a4eb2>.elementor-widget-container {
+        margin: 15px 0px 0px 0px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-e972a54>.elementor-widget-container {
+        margin: 15px 0px 0px 0px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-4ab3c95 {
+        padding: 0px 10px 0px 10px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-f43bf5b {
+        padding: 0px 15px 0px 15px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-c0ee174>.elementor-element-populated {
+        margin: 0px 0px 0px 0px;
+        --e-column-margin-right: 0px;
+        --e-column-margin-left: 0px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-e65b066>.elementor-element-populated {
+        margin: 0px 0px 0px 0px;
+        --e-column-margin-right: 0px;
+        --e-column-margin-left: 0px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-f2d9af7 {
+        font-size: 120px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-ac55a7a {
+        font-size: 120px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-63d075e {
+        margin-top: 0px;
+        margin-bottom: 0px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-480850d {
+        --spacer-size: 30px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-49f7a24 {
+        padding: 107px 5px 50px 5px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-14998a8 {
+        padding: 0px 15px 0px 15px;
+    }
+}
+
+@media(max-width:767px) {
+    .elementor-2130 .elementor-element.elementor-element-8ced1fd>.elementor-element-populated {
+        border-width: 0px 0px 0px 0px;
+        padding: 0px 0px 0px 0px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-c2aff49 .elementor-image-box-img {
+        margin-bottom: 25px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-f5a6422>.elementor-element-populated {
+        margin: 60px 0px 0px 0px;
+        --e-column-margin-right: 0px;
+        --e-column-margin-left: 0px;
+        padding: 0px 0px 0px 0px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-3eb352d .elementor-image-box-img {
+        margin-bottom: 25px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-ec173bc>.elementor-element-populated {
+        border-width: 0px 0px 0px 0px;
+        padding: 0px 0px 0px 0px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-d3cebe8 .elementor-image-box-img {
+        margin-bottom: 25px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-98d052c>.elementor-element-populated {
+        padding: 0em 0em 0em 0em;
+    }
+    .elementor-2130 .elementor-element.elementor-element-2f29afb .elementor-image-box-img {
+        margin-bottom: 25px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-0ff548b {
+        margin-top: 20px;
+        margin-bottom: 0px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-eaf8244>.elementor-element-populated {
+        margin: 0px 0px 0px 0px;
+        --e-column-margin-right: 0px;
+        --e-column-margin-left: 0px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-fa2d620>.elementor-element-populated {
+        margin: 30px 0px 0px 0px;
+        --e-column-margin-right: 0px;
+        --e-column-margin-left: 0px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-ce228a3.elementor-column>.elementor-widget-wrap {
+        justify-content: flex-start;
+    }
+    .elementor-2130 .elementor-element.elementor-element-e72befe>.elementor-widget-container {
+        margin: 70px 0px 0px 0px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-0a67c04>.elementor-widget-container {
+        margin: 70px 0px 0px 0px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-014e69f .elementor-image-box-img {
+        margin-bottom: 23px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-3d6affb>.elementor-widget-container {
+        margin: 15px 0px 0px 0px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-3d6affb .elementor-image-box-img {
+        margin-bottom: 23px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-88b2e48 .elementor-image-box-img {
+        margin-bottom: 23px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-b885d6e .elementor-image-box-img {
+        margin-bottom: 23px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-8215bb0>.elementor-widget-container {
+        margin: 15px 0px 0px 0px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-f43bf5b {
+        padding: 0px 10px 0px 10px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-f2d9af7 {
+        font-size: 60px;
+        letter-spacing: 0px;
+    }
+    body:not(.rtl) .elementor-2130 .elementor-element.elementor-element-ac55a7a {
+        left: 20px;
+    }
+    body.rtl .elementor-2130 .elementor-element.elementor-element-ac55a7a {
+        right: 20px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-ac55a7a {
+        bottom: 3px;
+        font-size: 60px;
+        letter-spacing: 0px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-2ff3698 {
+        padding: 78px 5px 110px 5px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-2f4c8bf iframe {
+        height: 400px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-292bec0 {
+        margin-top: 15px;
+        margin-bottom: 15px;
+    }
+    .elementor-2130 .elementor-element.elementor-element-840a0a3>.elementor-widget-container {
+        margin: 0px 0px 0px 0px;
+    }
+}
